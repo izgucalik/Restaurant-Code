@@ -35,7 +35,7 @@ namespace Restaurant
       Console.WriteLine("Total Price: " + TotalPrice);      
       Console.WriteLine("---------------------------------");
      
-     Consele.Read(); 
+     Console.Read(); 
     }
   }
 }
