@@ -13,10 +13,17 @@ namespace Restaurant
       
       
       //The amount of meals
-      int PizzaAmount = 2;
-      int HamburgerAmount = 0;
-      int BaklavaAmount = 1;
-      int TeaAmount = 3;
+      Console.Write("Enter the number of Pizza:");
+      int PizzaAmount = int.Parse(Console.ReadLine());
+
+      Console.Write("Enter the number of Hamburger:");
+      int HamburgerAmount = int.Parse(Console.ReadLine());
+
+      Console.Write("Enter the number of Baklava:");
+      int BaklavaAmount = int.Parse(Console.ReadLine());
+
+      Console.Write("Enter the number of Tea:");
+      int TeaAmount = int.Parse(Console.ReadLine());
       
       //Calculate the total price
       int TotalPricePizza = PizzaCost * PizzaAmount;
@@ -25,14 +32,15 @@ namespace Restaurant
       int TotalPriceTea = TeaCost * TeaAmount;
       int TotalPrice = TotalPricePizza + TotalPriceHamburger + TotalPriceBaklava + TotalPriceTea;
       
-      //Commands Console.WriteLine("--------------------------------------");
+      //Commands 
+      Console.WriteLine();
       Console.WriteLine("------------ The Bill -------------");
-      Console.WriteLine("Pizza Total: " + TotalPricePizza);
-      Console.WriteLine("Hamburger Total: " + TotalPriceHamburger);
-      Console.WriteLine("Baklava Total: " + TotalPriceBaklava);
-      Console.WriteLine("Tea Total: " + TotalPriceTea); 
+      Console.WriteLine("Pizza Total: " + TotalPricePizza + " TL");
+      Console.WriteLine("Hamburger Total: " + TotalPriceHamburger + " TL");
+      Console.WriteLine("Baklava Total: " + TotalPriceBaklava + " TL");
+      Console.WriteLine("Tea Total: " + TotalPriceTea + " TL"); 
       Console.WriteLine("---------------------------------");
-      Console.WriteLine("Total Price: " + TotalPrice);      
+      Console.WriteLine("Total Price: " + TotalPrice + " TL");      
       Console.WriteLine("---------------------------------");
      
      Console.Read(); 
